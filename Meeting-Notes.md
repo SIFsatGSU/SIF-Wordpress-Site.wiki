@@ -1,1 +1,1 @@
-- 9-26 
+- [9-26](https://github.com/SIFsatGSU/SIF-Wordpress-Site/wiki/9-26-Meeting-Notes)
